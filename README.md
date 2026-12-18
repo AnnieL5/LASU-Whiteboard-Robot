@@ -9,7 +9,7 @@ As mechatronics engineering students, we have heard numerous times of our profs 
 
 ## What it does
 
-- **Autonomous plotting:** Select and draw a square, star, or triangle from the VEX Brain menu.
+- **Autonomous plotting:** Select and draw a square, star, or triangle from the VEX Brain menu. You can also upload your own diagram!
 - **Remote control:** Use the VEX Controller joysticks to move the robot across the board.
 - **Pen actuation:** Raise and lower the marker using the controller's F-Up and F-Down buttons.
 - **Emergency stop:** E-Up stops remote movement immediately; in autonomous mode, the current short movement segment is allowed to finish before stopping.
@@ -37,12 +37,16 @@ The software represents board locations as `(x, y)` points and converts them int
 ```text
 whiteboard-plotter/
 ├── README.md
-├── src/
+├── laptop_app/
+│   └── main.cpp
+├── vex_robot/src/
 │   └── main.cpp
 └── docs/
     └── design-and-limitations.md
 ```
+The `laptop_app` folder contains the program that converts the image into a list of coordinates for the robot to follow.
 
+The `vex_robot` folder contains VEX C++ code to upload to the robot.
 ### Software Requirements
 OpenCV version is 5.0.0 (for windows)
 
